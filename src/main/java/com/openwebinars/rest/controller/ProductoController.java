@@ -29,6 +29,7 @@ public class ProductoController {
 	@GetMapping("/producto")
 	public List<Producto> obtenerTodos() {
 		// Vamos a modificar este código
+		System.out.println("hola para ti mi cola");
 		return null;
 	}
 
